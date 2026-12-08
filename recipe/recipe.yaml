@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: spec2nii
-  version: "0.8.17"
+  version: "0.8.18"
 
 package:
   name: ${{ name | lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spec2nii/spec2nii-${{ version }}.tar.gz
-  sha256: de2412bee631d0e3fa6390055ac9dce3ce6bd5a46435e7078be04e8bc147e4ed
+  sha256: ac8c99eb0efea2381691d232c97e5f7299a1408514b27f57c2628db1a200513d
 
 build:
   noarch: python
