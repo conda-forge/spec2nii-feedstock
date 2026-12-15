@@ -3,15 +3,15 @@ About spec2nii-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/spec2nii-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/wexeee/spec2nii
+Home: https://github.com/wtclarke/spec2nii
 
 Package license: BSD-3-Clause
 
-Summary: Multi-format in vivo MR spectroscopy conversion to NIfTI
+Summary: Multi-format in vivo MR spectroscopy conversion to NIFTI
 
-Development: https://github.com/wexeee/spec2nii
+Development: https://github.com/wtclarke/spec2nii
 
-Documentation: https://github.com/wexeee/spec2nii
+Documentation: https://github.com/wtclarke/spec2nii
 
 A program for multi-format in vivo MR spectroscopy conversion to NIFTI.
 
