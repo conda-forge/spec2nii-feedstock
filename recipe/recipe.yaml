@@ -22,7 +22,7 @@ build:
 
 requirements:
   build:
-    - python >=3.10
+    - python >=${{ python_min }}
     - pip
   host:
     - python ${{ python_min }}.*
@@ -31,15 +31,15 @@ requirements:
     - setuptools-scm >=8
   run:
     - python >=${{ python_min }}
-    - numpy >=1.26
-    - nibabel
+    - numpy >=1.26,<3.0
+    - nibabel >=5.3,<6.0
     - pydicom >=3,<4
-    - pymapvbvd >=0.6.0
-    - scipy >=1.13
+    - pymapvbvd >=0.7.2,<1.0
+    - scipy >=1.13,<2.0
     - brukerapi >=0.2.5,<0.2.6
-    - pandas
-    - nifti-mrs >=1.4.1
-    - chardet
+    - pandas >=2.2,<4.0
+    - nifti-mrs >=1.4.1,<2.0
+    - chardet >=7,<8
     - textual >=7.4.0,<9
 
 tests:
@@ -57,14 +57,14 @@ tests:
       - spec2nii --help
 
 about:
-  homepage: https://github.com/wexeee/spec2nii
+  homepage: https://github.com/wtclarke/spec2nii
   license: BSD-3-Clause
   license_file: LICENSE
-  summary: Multi-format in vivo MR spectroscopy conversion to NIfTI
+  summary: Multi-format in vivo MR spectroscopy conversion to NIFTI
   description: |
     A program for multi-format in vivo MR spectroscopy conversion to NIFTI.
-  documentation: https://github.com/wexeee/spec2nii
-  repository: https://github.com/wexeee/spec2nii
+  documentation: https://github.com/wtclarke/spec2nii
+  repository: https://github.com/wtclarke/spec2nii
 
 extra:
   recipe-maintainers:
